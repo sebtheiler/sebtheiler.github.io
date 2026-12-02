@@ -1,0 +1,57 @@
+{{ define "main" }}
+<div class="paper-container">
+  <header class="paper-header">
+    <h1 class="paper-title">{{ .Title }}</h1>
+
+    {{ with .Params.authors }}
+    <div class="paper-authors">
+      {{- range $i, $a := . -}}
+      {{- if $i }}<span class="paper-author-sep">,</span> {{ end -}}
+      <span class="paper-author">
+        {{- with $a.url }}<a href="{{ . }}">{{ $a.name }}</a>{{ else }}{{ $a.name }}{{ end -}}
+      </span>
+      {{- end -}}
+    </div>
+    {{ end }}
+
+    {{ with .Params.affiliation }}
+    <div class="paper-affiliation">{{ . }}</div>
+    {{ end }}
+
+    {{ with .Params.links }}
+    <div class="paper-links">
+      {{ range . }}
+      {{ $icon := partial "paper-icon.html" .icon }}
+      {{ if .url }}
+      <a class="paper-pill" href="{{ .url }}">{{ $icon }}<span>{{ .name }}</span></a>
+      {{ else }}
+      <span class="paper-pill is-disabled" aria-disabled="true" data-tooltip="Coming soon" tabindex="0">
+        {{ $icon }}<span>{{ .name }}</span>
+      </span>
+      {{ end }}
+      {{ end }}
+    </div>
+    {{ end }}
+  </header>
+
+  {{ with .Params.media }}
+  <section class="paper-media">
+    {{ range . }}
+    <figure class="paper-media-item{{ with .size }} is-{{ . }}{{ end }}">
+      {{ if or (strings.HasSuffix .src ".mp4") (strings.HasSuffix .src ".webm") }}
+      <video src="{{ .src }}" autoplay muted loop playsinline {{ with .poster }}poster="{{ . }}"{{ end }}></video>
+      {{ else }}
+      <img src="{{ .src }}" alt="{{ .caption | default "" }}" loading="lazy" />
+      {{ end }}
+      {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  <section class="paper-abstract">
+    <h2>{{ .Params.abstract_heading | default "Abstract" }}</h2>
+    <div class="entry-content">{{ .Content }}</div>
+  </section>
+</div>
+{{ end }}

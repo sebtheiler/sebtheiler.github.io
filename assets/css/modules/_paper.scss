@@ -1,0 +1,170 @@
+/* --- Paper project pages (layout = "paper") --- */
+.paper-container {
+  max-width: 900px;
+  margin: 6rem auto;
+  padding: 0 1.5rem;
+}
+
+.paper-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.paper-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+}
+
+.paper-authors {
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.paper-authors a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.paper-authors a:hover {
+  text-decoration: underline;
+}
+
+.paper-author-sep {
+  margin-right: 0.35em;
+}
+
+.paper-affiliation {
+  font-size: 1rem;
+  opacity: 0.75;
+  margin-bottom: 1.5rem;
+}
+
+.paper-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.paper-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.45em 1.1em;
+  border-radius: 999px;
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: opacity 0.2s, background 0.2s;
+}
+
+a.paper-pill:hover {
+  background: var(--link);
+}
+
+.paper-pill.is-disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.paper-icon {
+  width: 1.05em;
+  height: 1.05em;
+}
+
+/* Tooltip for disabled pills: shows on hover and keyboard focus, unlike `title` */
+.paper-pill[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 0.3em 0.7em;
+  border-radius: 6px;
+  background: var(--bg-emphasis);
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+
+.paper-pill[data-tooltip]:hover::after,
+.paper-pill[data-tooltip]:focus::after {
+  opacity: 1;
+}
+
+/* The tooltip should be fully visible even though the pill is faded */
+.paper-pill.is-disabled:hover,
+.paper-pill.is-disabled:focus {
+  opacity: 0.7;
+}
+
+.paper-media {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 0 0 3rem;
+}
+
+.paper-media-item {
+  margin: 0;
+}
+
+/* size = "headline": full row, centered, capped so near-square videos stay on screen */
+.paper-media-item.is-headline {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 100%;
+  max-width: 560px;
+}
+
+/* size = "wide": full row, for wide-aspect clips */
+.paper-media-item.is-wide {
+  grid-column: 1 / -1;
+}
+
+.paper-media-item video,
+.paper-media-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.paper-media-item figcaption {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  text-align: center;
+  margin-top: 0.4rem;
+}
+
+.paper-abstract h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.paper-abstract .entry-content {
+  text-align: justify;
+  hyphens: auto;
+}
+
+@media (max-width: 600px) {
+  .paper-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* KaTeX defaults to 1.21em, which is too large next to EB Garamond's small x-height */
+.entry-content .katex {
+  font-size: 1.03em;
+}
