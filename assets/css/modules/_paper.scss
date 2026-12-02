@@ -118,6 +118,11 @@ a.paper-pill:hover {
   margin: 0;
 }
 
+/* Media placed after the abstract */
+.paper-media.is-after {
+  margin: 3rem 0 0;
+}
+
 /* size = "headline": full row, centered, capped so near-square videos stay on screen */
 .paper-media-item.is-headline {
   grid-column: 1 / -1;
@@ -167,4 +172,9 @@ a.paper-pill:hover {
 /* KaTeX defaults to 1.21em, which is too large next to EB Garamond's small x-height */
 .entry-content .katex {
   font-size: 1em;
+}
+
+/* Videos embedded in regular project pages via the video shortcode */
+.entry-content .paper-media-item {
+  margin: 2rem 0;
 }

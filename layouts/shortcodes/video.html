@@ -1,0 +1,3 @@
+{{- /* Looping, muted, autoplaying video with an optional caption.
+       Usage: {{< video src="/path/clip.mp4" caption="..." >}} */ -}}
+{{ partial "paper-media-item.html" (dict "src" (.Get "src") "caption" (.Get "caption") "size" (.Get "size")) }}

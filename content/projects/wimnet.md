@@ -2,7 +2,8 @@
 title = "WiMNet"
 author = ["Sebastian Theiler"]
 date = 2025-08-29
-lastmod = 2026-01-07T19:59:20-05:00
+lastmod = 2026-12-02T10:52:02-06:00
+tags = ["paper"]
 draft = false
 weight = 5
 cover = "/ox-hugo/indigo.png"
@@ -26,7 +27,3 @@ My work focused on enhancing the interactivity and integration of the INDIGO mis
 ## Results {#results}
 
 This work culminated in my first academic publication: I co-authored [a paper](https://scholar.google.com/scholar?oi=bibs&cluster=4148381964547874713&hl=en) accepted to [IEEE World Forum on Public Safety Technology (WFPST) 2025](https://ieee-wfpst.org/program/technical-papers-program/), describing INDIGO's design, its performance under simulated emergency scenarios, and proposed extensions for multi-operator coordination.
-
-
-[//]: # "Exported with love from a post written in Org mode"
-[//]: # "- https://github.com/kaushalmodi/ox-hugo"

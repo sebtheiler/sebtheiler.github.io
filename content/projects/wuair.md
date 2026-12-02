@@ -2,7 +2,7 @@
 title = "Autonomous Racing Path Planning"
 author = ["Sebastian Theiler"]
 date = 2026-01-06
-lastmod = 2026-01-07T19:52:42-05:00
+lastmod = 2026-12-02T10:52:01-06:00
 tags = ["robotics", "planning", "computational-geometry", "convex-optimization"]
 draft = false
 weight = 3
@@ -16,7 +16,7 @@ The team has just begun, so I am building a path planning module from the ground
 -   Technologies and Skills: ROS2, C++, Python, Computational Geometry (`scipy`), Convex Optimization (`cvxpy`)
 -   Fall 2025 to Present
 
-{{< figure src="/ox-hugo/min_curv_rviz.png" caption="<span class=\"figure-number\">Figure 1: </span>A segment of a minimum-curvature optimized path in simulation." >}}
+{{< figure src="images/wuair/min_curv_rviz.png" caption="<span class=\"figure-number\">Figure 1: </span>A segment of a minimum-curvature optimized path in simulation." >}}
 
 
 ## Approach {#approach}
@@ -26,7 +26,3 @@ The simplest approach to path planning is to follow the middle of the race track
 Simple spline fitting works for the first lap before we know the complete layout of the track. However, this approach does not take into account the actual dynamics of the vehicle: it is a lot easier to go fast when you don't have to turn as much! Therefore, we start with a spline fit around the track as a reference line and seek to find what sort of deviations from the reference line we can make to minimize curvature.
 
 As-is, this would be a nonlinear optimization problem that would be computationally prohibitive to solve: an eternity given the time constraints of the competition. However, it can be manipulated into a quadratic programming problem by making several simplifications, such as assuming that the velocity along the optimal line will be comparable to the velocity along the reference line. This allows us to minimize curvature by only considering acceleration along the optimal line. Forming the problem through quadratic programming with the `cvxpy` library gives a solution in under a second. The resulting minimum curvature line is considerably faster than the naive middle line.
-
-
-[//]: # "Exported with love from a post written in Org mode"
-[//]: # "- https://github.com/kaushalmodi/ox-hugo"

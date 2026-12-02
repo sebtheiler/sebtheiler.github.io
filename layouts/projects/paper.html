@@ -34,18 +34,13 @@
     {{ end }}
   </header>
 
-  {{ with .Params.media }}
+  {{- /* Headline media sits above the abstract; all other media goes below it. */}}
+  {{ $headline := where (.Params.media | default slice) "size" "headline" }}
+  {{ $rest := where (.Params.media | default slice) "size" "!=" "headline" }}
+
+  {{ with $headline }}
   <section class="paper-media">
-    {{ range . }}
-    <figure class="paper-media-item{{ with .size }} is-{{ . }}{{ end }}">
-      {{ if or (strings.HasSuffix .src ".mp4") (strings.HasSuffix .src ".webm") }}
-      <video src="{{ .src }}" autoplay muted loop playsinline {{ with .poster }}poster="{{ . }}"{{ end }}></video>
-      {{ else }}
-      <img src="{{ .src }}" alt="{{ .caption | default "" }}" loading="lazy" />
-      {{ end }}
-      {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
-    </figure>
-    {{ end }}
+    {{ range . }}{{ partial "paper-media-item.html" . }}{{ end }}
   </section>
   {{ end }}
 
@@ -53,5 +48,11 @@
     <h2>{{ .Params.abstract_heading | default "Abstract" }}</h2>
     <div class="entry-content">{{ .Content }}</div>
   </section>
+
+  {{ with $rest }}
+  <section class="paper-media is-after">
+    {{ range . }}{{ partial "paper-media-item.html" . }}{{ end }}
+  </section>
+  {{ end }}
 </div>
 {{ end }}

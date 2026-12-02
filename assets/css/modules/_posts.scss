@@ -216,3 +216,24 @@
   padding: 1rem 1rem 1rem 1.5rem;
   border-radius: 0 8px 8px 0;
 }
+
+/* Cover image under the post header (single.html). The negative top margin
+   pulls it up into the header's bottom spacing (3rem margin + 2rem padding),
+   which is sized for pages that go straight into text. */
+.post-cover {
+  margin: -3rem 0 2.5rem;
+}
+
+.post-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.post-cover figcaption {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  text-align: center;
+  margin-top: 0.4rem;
+}

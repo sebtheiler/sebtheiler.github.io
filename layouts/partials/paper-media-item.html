@@ -1,0 +1,9 @@
+{{- /* One media entry from a paper page's `media` list. Context: the entry. */ -}}
+<figure class="paper-media-item{{ with .size }} is-{{ . }}{{ end }}">
+  {{ if or (strings.HasSuffix .src ".mp4") (strings.HasSuffix .src ".webm") }}
+  <video src="{{ .src }}" autoplay muted loop playsinline {{ with .poster }}poster="{{ . }}"{{ end }}></video>
+  {{ else }}
+  <img src="{{ .src }}" alt="{{ .caption | default "" }}" loading="lazy" />
+  {{ end }}
+  {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
