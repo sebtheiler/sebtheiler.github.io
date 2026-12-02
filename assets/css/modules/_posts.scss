@@ -191,11 +191,12 @@
   font-family: "Fira Code", "Consolas", monospace;
 }
 
-.entry-content p code {
+/* Inline code anywhere in the body */
+.entry-content :not(pre) > code {
   background: var(--bg-code);
-  padding: 2px 5px;
+  padding: 1px 4px;
   border-radius: 4px;
-  font-size: 0.9em;
+  font-size: 0.78em;
 }
 
 .entry-content img {

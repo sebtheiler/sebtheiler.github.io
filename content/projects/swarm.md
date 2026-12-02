@@ -2,19 +2,18 @@
 title = "Modular Swarm Robotics"
 author = ["Sebastian Theiler"]
 date = 2026-01-07
-lastmod = 2026-01-07T20:02:36-05:00
+lastmod = 2026-12-02T11:50:54-06:00
 tags = ["robotics", "planning", "control", "modular-robotics"]
 draft = false
 weight = 1
 cover = "/ox-hugo/swarm1.png"
+cover_caption = "Several Swarm modules connected to form a larger structure."
 +++
 
 As captain of the [WashU Robotics](https://washurobotics.com/) [Swarm Team](https://washurobotics.com/Projects/swarm), I lead the development of modular, self-assembling robots capable of forming collective structures. The goal is to study emergent behavior, distributed control, and self-replication in multi-agent systems. My work on Swarm is done under the supervision of Yiannis Kantaros, whom I am working with to develop planning and control algorithms for the project.
 
 -   Technologies: ROS2, C++, Python, OpenCV, Raspberry Pi, XBee, KiCAD, 3D Printing
--   Fall 2024 to Present
-
-{{< figure src="/ox-hugo/swarm1.png" caption="<span class=\"figure-number\">Figure 1: </span>Several Swarm modules connected to form a larger structure" >}}
+-   Fall 2024 to Spring 2026
 
 
 ## Approach {#approach}
@@ -47,7 +46,3 @@ On a lower level, the robots need to actually move between edges in this graph. 
 Last spring, we demonstrated the ability of our modular Swarm robots to form structures that were capable of completing more tasks than any individual robot could achieve, such as crossing small bridges. We also demonstrated the ability of several robots to achieve simple navigation simultaneously while avoiding collisions.
 
 Swarm is still under heavy development, and I hope to publish our accomplishments. The first publication will focus on our hardware, which we will open source, and will focus on the ability of our Swarm to use tools. After this, I will focus on follow-up papers regarding planning, navigation, and control with modular robots, using our hardware platform as a base.
-
-
-[//]: # "Exported with love from a post written in Org mode"
-[//]: # "- https://github.com/kaushalmodi/ox-hugo"

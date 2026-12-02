@@ -1,20 +1,19 @@
 +++
-title = "WiMNet"
+title = "Reliable Communication During Disasters at WiMNet"
 author = ["Sebastian Theiler"]
 date = 2025-08-29
-lastmod = 2026-12-02T10:52:02-06:00
+lastmod = 2026-12-02T12:25:05-06:00
 tags = ["paper"]
 draft = false
 weight = 5
-cover = "/ox-hugo/indigo.png"
+cover = "/projects/wimnet/indigo-plan-review.jpg"
+cover_caption = "The INDIGO user interface displays radio units affected by a natural disaster. An incident commander can draw a virtual slice to restore coverage by pooling resources from other operators."
 +++
 
 At Columbia University's [Wireless &amp; Mobile Networking (WiMNet) Lab](https://wimnet.ee.columbia.edu/), I researched resilient Open RAN (O-RAN) 5G architectures to enhance communication reliability for emergency and public safety networks under disaster conditions. This research is part of an effort to integrate AI-driven control into mobile infrastructure.
 
 -   Technologies: O-RAN, Go, Python, Linux, Git, 5G Networking
 -   Summer 2025
-
-{{< figure src="/ox-hugo/indigo.png" caption="<span class=\"figure-number\">Figure 1: </span>A screenshot of the INDIGO Mission User Interface, displaying several radio units providing coverage to an area. Gray areas are degraded, but an operator can draw a virtual slice to restore coverage by pooling resources from other operators." >}}
 
 
 ## Approach {#approach}

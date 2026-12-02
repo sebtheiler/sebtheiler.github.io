@@ -2,11 +2,12 @@
 title = "Autonomous Racing Path Planning"
 author = ["Sebastian Theiler"]
 date = 2026-01-06
-lastmod = 2026-12-02T10:52:01-06:00
+lastmod = 2026-12-02T11:50:52-06:00
 tags = ["robotics", "planning", "computational-geometry", "convex-optimization"]
 draft = false
 weight = 3
 cover = "/ox-hugo/min_curv_rviz.png"
+cover_caption = "A segment of a minimum-curvature optimized path in simulation."
 +++
 
 I was recently recruited to lead the path planning team for the new WashU AI Racing Team that will compete in the Formula Student AI competition. Our team is building an autonomous system to drive a pre-built formula-style race car, capable of reaching over 80 mph, around the Silverstone Circuit in England.
@@ -14,9 +15,7 @@ I was recently recruited to lead the path planning team for the new WashU AI Rac
 The team has just begun, so I am building a path planning module from the ground up. Path planning is designing the optimal race line to complete the course as quickly as possible, based on the perceived information about the race track.
 
 -   Technologies and Skills: ROS2, C++, Python, Computational Geometry (`scipy`), Convex Optimization (`cvxpy`)
--   Fall 2025 to Present
-
-{{< figure src="images/wuair/min_curv_rviz.png" caption="<span class=\"figure-number\">Figure 1: </span>A segment of a minimum-curvature optimized path in simulation." >}}
+-   Fall 2025 to Fall 2026
 
 
 ## Approach {#approach}

@@ -2,18 +2,19 @@
 title = "Alu Learn"
 author = ["Sebastian Theiler"]
 date = 2023-05-01
-lastmod = 2026-01-07T20:01:27-05:00
+lastmod = 2026-12-02T12:04:13-06:00
 draft = false
 weight = 13
 cover = "/ox-hugo/alulearn.png"
+cover_caption = "Alu Learn's landing page."
 +++
 
-As a sophomore in high school, I founded [Alu Learn](https://alulearn.com), an ed-tech platform designed to help high school students master AP content through spaced repetition.
+As a sophomore in high school, I founded [Alu Learn](https://github.com/sebtheiler/alu-learn/), an ed-tech platform designed to help high school students master AP content through spaced repetition.
 
 -   Technologies: React, Next.js, TypeScript, PostgreSQL, Stripe, Tailwind CSS
 -   Fall 2021 to Spring 2023
 
-{{< figure src="/ox-hugo/alulearn.png" caption="<span class=\"figure-number\">Figure 1: </span>The landing page of Alu Learn." >}}
+I've since retired the site. It's [open-source](https://github.com/sebtheiler/alu-learn) for anyone interested in self-hosting, though I no longer make updates.
 
 
 ## Approach {#approach}
@@ -26,7 +27,3 @@ The platform's core is a flashcard engine with over 100,000 entries. I implement
 ## Results {#results}
 
 Over two years, Alu Learn scaled from a local pilot to over 1,000 students nationwide, generating sustainable revenue through subscriptions. The platform provided a reliable, adaptive study experience that empowered students to excel in AP courses while giving me experience in architecting and deploying full-stack systems.
-
-
-[//]: # "Exported with love from a post written in Org mode"
-[//]: # "- https://github.com/kaushalmodi/ox-hugo"

@@ -31,7 +31,6 @@ I have written the site with [Hugo](https://gohugo.io/) for its integration with
 - [Keita Yamada](https://p5aholic.me/) for inspiring the layout of the homepage
 - [Horizon Theme](https://horizontheme.netlify.app/) for inspiring the color schemes
 
-<br>
-<hr>
+---
 
 My last name is pronounced "Tyler."

@@ -2,10 +2,11 @@
 title = "Linear Temporal Logic for Quadruped Exploration"
 author = ["Sebastian Theiler"]
 date = 2025-05-01
-lastmod = 2026-01-07T20:01:38-05:00
+lastmod = 2026-12-02T11:58:50-06:00
 draft = false
 weight = 6
 cover = "/ox-hugo/ltlpipeline.png"
+cover_caption = "Natural Language to Task Execution Pipeline: Natural language is converted into text, which an LLM parses into an LTL formula under human supervision. The formula is then converted into a task to be executed by the Go2."
 +++
 
 As a research assistant in the Kantaros Autonomous Controls Lab, I implemented autonomous exploration and control algorithms on a Unitree Go2 quadruped. This involved converting natural language ("go to region A while avoiding region B") into linear temporal logic, a formal language for describing conditions over time. The generated linear temporal logic expression could then be converted into a series of waypoints that would fulfill the objectives.
@@ -13,9 +14,7 @@ As a research assistant in the Kantaros Autonomous Controls Lab, I implemented a
 -   Technologies: ROS2, Python, C++, Path Planning and Navigation
 -   Fall 2024 to Spring 2025
 
-{{< figure src="/ox-hugo/ltlpipeline.png" caption="<span class=\"figure-number\">Figure 1: </span>Natural Language to Task Execution Pipeline: Natural language is converted into text, which an LLM parses into an LTL formula under human supervision. The formula is then converted into a task to be executed by the Go2." >}}
-
-{{< figure src="/ox-hugo/ltlnav.png" caption="<span class=\"figure-number\">Figure 2: </span>Visualized navigation (RViz) of the Go2 quadruped around an obstacle." >}}
+{{< figure src="/ox-hugo/ltlnav.png" caption="<span class=\"figure-number\">Figure 1: </span>Visualized navigation (RViz) of the Go2 quadruped around an obstacle." >}}
 
 
 ## Approach {#approach}
@@ -32,7 +31,3 @@ For task specification, spoken natural language instructions are transcribed usi
 The resulting system is a step toward robots capable of executing high-level human intent safely and reliably in complex, partially observed environments. I presented our work at both the undergraduate research symposium and the departmental ESE day and gave some fun demonstrations with the quadruped.
 
 Future work will integrate semantic mapping (SSMI) into the planner, allowing tasks to reference meaningful objects or regions in the environment rather than abstract waypoints. This integration enables the robot to interpret commands like "go to the desk, then the charging station, avoiding obstacles" while maintaining formal guarantees provided by LTL synthesis.
-
-
-[//]: # "Exported with love from a post written in Org mode"
-[//]: # "- https://github.com/kaushalmodi/ox-hugo"
