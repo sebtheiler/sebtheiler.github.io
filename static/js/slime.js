@@ -215,7 +215,8 @@ function update() {
 
   // Re-fetch in case theme is toggled
   const backgroundRGB = hexToRgb(getThemeColor("--bg"));
-  const agentRGB = hexToRgb(getThemeColor("--border"));
+  // --slime lets the trail color differ from --border; falls back to --border
+  const agentRGB = hexToRgb(getThemeColor("--slime") || getThemeColor("--border"));
 
   // Update image data
   const data = imageData.data;

@@ -1,22 +1,16 @@
-:root {
-  --bg: #e6c9a1;
-  --bg-code: #ffffff; /* TODO */
-  --bg-emphasis: #c7a483;
-  --bg-alt-emphasis: #b79c76;
-  --text: #222222;
-  --link: #520d01;
-  --border: #520d01;
-}
+// Must be hexes as slime.js parses them.
 
-// [data-theme="dark"] {
-//   --bg: #0f1c2e;
-//   --bg-code: #09111c;
-//   --bg-emphasis: #1e3a52;
-//   --bg-alt-emphasis: #2a4d69;
-//   --text: #dcebf5;
-//   --link: #5cdb95;
-//   --border: #5cdb95;
-// }
+:root {
+  --bg: #f5f7f8;
+  --bg-code: #eef2f4;
+  --bg-emphasis: #e7ecef;
+  --bg-alt-emphasis: #d9e1e5;
+  --text: #1f2730;
+  --link: #142638;
+  --border: #18293a;
+  --slime: #0b141d;
+  --dropcap: #24507a;
+}
 
 [data-theme="dark"] {
   --bg: #232530;
@@ -26,4 +20,6 @@
   --text: #c7c9cb;
   --link: #fab795;
   --border: #e95379;
+  --slime: #e95379;
+  --dropcap: #e95379;
 }
