@@ -25,10 +25,11 @@
     <nav id="navbar" class="floating-nav">
       <div class="nav-filter"></div>
       <div class="nav-links">
-        <a href="/">Home</a>
-        <a href="/projects">Projects</a>
-        <a href="/blog">Blog</a>
-        <a href="/about">About</a>
+        {{- $url := .RelPermalink }}
+        <a href="/"{{ if .IsHome }} class="is-active" aria-current="page"{{ end }}>Home</a>
+        <a href="/projects"{{ if hasPrefix $url "/projects/" }} class="is-active" aria-current="page"{{ end }}>Projects</a>
+        <a href="/blog"{{ if hasPrefix $url "/blog/" }} class="is-active" aria-current="page"{{ end }}>Blog</a>
+        <a href="/about"{{ if hasPrefix $url "/about/" }} class="is-active" aria-current="page"{{ end }}>About</a>
       </div>
 
       <button id="theme-toggle" aria-label="Toggle Dark Mode">
