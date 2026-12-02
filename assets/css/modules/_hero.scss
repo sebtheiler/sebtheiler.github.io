@@ -19,8 +19,8 @@
 
 .info-card {
   opacity: 95%;
-  max-width: 600px;
-  font-size: 24px;
+  max-width: 37.5rem;
+  font-size: 1.5rem;
   border-radius: 12px;
   position: relative;
   z-index: 1;
@@ -58,7 +58,7 @@
 .click-and-drag {
   position: absolute;
   bottom: 0;
-  right: 30px;
+  right: 1.875rem;
 }
 
 @media (max-width: 1000px) {

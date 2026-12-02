@@ -1,6 +1,6 @@
 /* --- Paper project pages (layout = "paper") --- */
 .paper-container {
-  max-width: 900px;
+  max-width: 56.25rem;
   margin: 6rem auto;
   padding: 0 1.5rem;
 }
@@ -109,7 +109,7 @@ a.paper-pill:hover {
 
 .paper-media {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
   gap: 1rem;
   margin: 0 0 3rem;
 }
@@ -128,7 +128,7 @@ a.paper-pill:hover {
   grid-column: 1 / -1;
   justify-self: center;
   width: 100%;
-  max-width: 560px;
+  max-width: 35rem;
 }
 
 /* size = "wide": full row, for wide-aspect clips */
