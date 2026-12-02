@@ -81,3 +81,14 @@
     display: none;
   }
 }
+
+/* Phones: clear the floating nav and keep the name inside the card */
+@media (max-width: 480px) {
+  .landing-overlay {
+    padding-top: 4.5rem;
+  }
+
+  .info-card h1 {
+    font-size: clamp(1.8rem, 10vw, 2.6rem);
+  }
+}
