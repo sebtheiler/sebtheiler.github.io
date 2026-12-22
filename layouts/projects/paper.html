@@ -23,7 +23,7 @@
       {{ range . }}
       {{ $icon := partial "paper-icon.html" .icon }}
       {{ if .url }}
-      <a class="paper-pill" href="{{ .url }}">{{ $icon }}<span>{{ .name }}</span></a>
+      <a class="paper-pill" href="{{ .url }}" target="_blank" rel="noopener">{{ $icon }}<span>{{ .name }}</span></a>
       {{ else }}
       <span class="paper-pill is-disabled" aria-disabled="true" data-tooltip="Coming soon" tabindex="0">
         {{ $icon }}<span>{{ .name }}</span>
