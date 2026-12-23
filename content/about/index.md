@@ -24,12 +24,14 @@ I have written the site with [Hugo](https://gohugo.io/) for its integration with
 
 ## Credits
 
-- [Velvetyne](https://velvetyne.fr/about/) for the fonts ("Grotesk" &copy; 2010-2023 by Frank Adebiaye)
-- [1001 Fonts](https://www.1001fonts.com/search.html?search=arabesque) for the drop caps ("Arabesque Initialen" by Typographer Mediengestaltung)
-- [Juxtopposed](https://codepen.io/Juxtopposed/pen/zYmoRKo) for inspiring the "grainyness" of the card on the homepage and the navbar
-- [Sebastian Lague](https://www.youtube.com/watch?v=X-iSQQgOd1A) for inspiring the slime mold on the homepage
-- [Keita Yamada](https://p5aholic.me/) for inspiring the layout of the homepage
-- [Horizon Theme](https://horizontheme.netlify.app/) for inspiring the color schemes
+- [Velvetyne](https://velvetyne.fr/about/) for the fonts ("Grotesk" &copy; 2010-2023 by Frank Adebiaye).
+- [1001 Fonts](https://www.1001fonts.com/search.html?search=arabesque) for the drop caps ("Arabesque Initialen" by Typographer Mediengestaltung).
+- [Juxtopposed](https://codepen.io/Juxtopposed/pen/zYmoRKo) for inspiring the "grainyness" of the card on the homepage and the navbar.
+- [Sebastian Lague](https://www.youtube.com/watch?v=X-iSQQgOd1A) for inspiring the slime mold on the homepage.
+- [Arrival (2016)](https://en.wikipedia.org/wiki/Arrival_(film)) for inspiring the logograms on the homepage.
+- [Keita Yamada](https://p5aholic.me/) for inspiring the layout of the homepage.
+- [Horizon Theme](https://horizontheme.netlify.app/) for inspiring the dark color scheme.
+- All authors whose work was used to train the LLMs that have assisted me in creating this site---in particular, in writing the WebGPU animations on the homepage, which replace the old CPU physarum animation.
 
 ---
 

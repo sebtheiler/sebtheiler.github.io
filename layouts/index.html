@@ -1,6 +1,13 @@
 {{ define "main" }}
 
 <canvas id="hero-canvas" aria-hidden="true"></canvas>
+<video id="hero-video" data-crop="2.8" muted loop playsinline preload="auto" aria-hidden="true" hidden></video>
+<label class="hero-mode">
+  <select id="hero-mode" aria-label="Background animation">
+    <option value="logograms">Logograms</option>
+    <option value="physarum">Physarum</option>
+  </select>
+</label>
 
 <div class="landing-overlay">
   <div class="info-card">
@@ -45,5 +52,7 @@
   </div>
 </div>
 
-<script src="/js/slime.js"></script>
+<script src="/js/logograms.js"></script>
+<script src="/js/physarum.js"></script>
+<script src="/js/hero.js"></script>
 {{ end }}
